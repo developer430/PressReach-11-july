@@ -435,6 +435,17 @@ section.hero{display:none}
 }
 
 }
+
+@media (max-width:420px){
+
+
+        .hero-title {
+            font-size: 31px !important;
+        }
+        .hero-bottom-content h2 {
+            font-size: 35px;
+        }
+}
 @media (max-width:360px){
 .mobile-hero{min-height:700px}
 .hero-title{font-size:30px}
