@@ -223,7 +223,7 @@ a.plan-button{display:block;text-align:center;border-top:1px solid #d8e4ef;paddi
 .hero-title{color:#fff;font-weight:900;font-size:39px!important;line-height:148%;letter-spacing:1.77px;position:relative;z-index:5}
 .hero-title span{background:#0247a2d1;padding:0 7px}
 .hero-circles{display:flex;justify-content:space-between}
-.circle-item{width:127px;height:130px;background:rgb(255 255 255 / 85%);border-radius:50%;display:flex;align-items:center;justify-content:center;text-align:center;position:relative;box-shadow:0 8.68px 20.84px 0 #0d2B5214}
+.circle-item{width:110px;height:110px;background:rgb(255 255 255 / 85%);border-radius:50%;display:flex;align-items:center;justify-content:center;text-align:center;position:relative;box-shadow:0 8.68px 20.84px 0 #0d2B5214}
 .circle-item span{color:#0b376f;font-size:15px;font-weight:700;line-height:1.5}
 .hero-bottom-content{position:relative;z-index:5;padding-left:98px}
 .hero-bottom-content h2{color:#fff100;font-size:42px;line-height:1.08;font-weight:900;margin-bottom:14px;text-shadow:0 2px 5px rgba(0,0,0,.3)}
@@ -433,11 +433,16 @@ section.hero{display:none}
     position: relative;
     z-index: 9;
 }
+.logo {
+    max-width: 190px;
+}
 
 }
 
 @media (max-width:420px){
-
+    .logo {
+        max-width: 160px;
+    }
 
         .hero-title {
             font-size: 31px !important;
